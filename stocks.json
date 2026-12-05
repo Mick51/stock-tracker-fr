@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:54:34.280994+00:00",
+  "updated_at": "2026-12-05T10:18:13.087187+00:00",
   "items": [
     {
       "id": "ps5-standard-direct",
@@ -8,7 +8,7 @@
       "type": "Internet",
       "url": "https://direct.playstation.com/fr-fr/buy-consoles/playstation5-console",
       "in_stock": false,
-      "status": "Erreur HTTP 403"
+      "status": "Rupture de stock"
     },
     {
       "id": "xbox-series-x-ms",
